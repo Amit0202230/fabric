@@ -1,0 +1,122 @@
+CustomerID,FirstName,LastName,DOB,Gender,Email,MobileNumber,AddressLine1,AddressLine2,City,State,PostalCode,KYCStatus,RiskCategory
+CUST0001,Myra,Khan,22-02-2000,M,myra.khan28@examplebank.com,9815780866,"964, MG Road",Block B,Gurugram,HR,577381,Verified,High
+CUST0002,Ishaan,Singh,10-09-1990,M,ishaan.singh19@examplebank.com,9676456437,"883, MG Road",Apt 960,Bengaluru,KA,448015,Verified,Low
+CUST0003,Navya,Shetty,16-01-1992,M,navya.shetty86@examplebank.com,9362071441,"157, MG Road",Block B,Gurugram,HR,634692,Verified,Low
+CUST0004,Rohan,Nair,31-01-2002,F,rohan.nair55@examplebank.com,9888666071,"709, MG Road",Apt 960,Gurugram,HR,643619,Verified,Medium
+CUST0005,Sara,Iyer,26-12-2002,F,sara.iyer81@examplebank.com,9760256031,"751, MG Road",Apt 310,Ahmedabad,GJ,731437,Verified,Low
+CUST0006,Sara,Gupta,12-01-1978,M,sara.gupta92@examplebank.com,9374564516,"109, MG Road",Apt 310,Gurugram,HR,656368,Verified,Medium
+CUST0007,Krishna,Verma,29-03-1961,M,krishna.verma29@examplebank.com,9598143756,"764, MG Road",Apt 310,Bengaluru,KA,364035,Verified,High
+CUST0008,Ira,Iyer,29-01-1981,F,ira.iyer97@examplebank.com,9866395560,"629, MG Road",Apt 310,Chennai,TN,727938,Verified,High
+CUST0009,Advika,Iyer,10-10-1990,M,advika.iyer40@examplebank.com,9314700607,"491, MG Road",Block B,Pune,MH,110318,Verified,Low
+CUST0010,Advika,Sharma,19-08-1963,M,advika.sharma80@examplebank.com,9956135905,"408, MG Road",Block C,Ahmedabad,GJ,272382,Pending,Medium
+CUST0011,Rudra,Iyer,27-01-2000,F,rudra.iyer96@examplebank.com,9446130567,"554, MG Road",Block A,Ahmedabad,GJ,155123,Verified,Low
+CUST0012,Myra,Basu,16-07-1963,M,myra.basu93@examplebank.com,9176817185,"261, MG Road",Apt 1875,Kolkata,WB,522611,Verified,High
+CUST0013,Rohan,Sharma,03-01-1997,M,rohan.sharma88@examplebank.com,9672608491,"367, MG Road",Apt 1875,Noida,UP,425528,Verified,High
+CUST0014,Sara,Shetty,26-04-1979,M,sara.shetty36@examplebank.com,9446129248,"692, MG Road",Apt 1875,Gurugram,HR,611066,Pending,Low
+CUST0015,Ishaan,Verma,02-04-1966,M,ishaan.verma19@examplebank.com,9336835485,"654, MG Road",Apt 310,Bengaluru,KA,130484,Verified,Medium
+CUST0016,Sara,Khan,12-11-1976,M,sara.khan73@examplebank.com,9615412474,"885, MG Road",Block A,Mumbai,MH,335618,Verified,High
+CUST0017,Navya,Basu,21-04-1959,M,navya.basu55@examplebank.com,9835259081,"234, MG Road",Apt 960,Kolkata,WB,973220,Verified,Low
+CUST0018,Aditya,Gupta,11-04-1977,F,aditya.gupta18@examplebank.com,9457698365,"743, MG Road",Apt 310,Kolkata,WB,691115,Verified,Low
+CUST0019,Krishna,Verma,08-12-1983,F,krishna.verma26@examplebank.com,9324087193,"179, MG Road",Block C,Chennai,TN,880876,Verified,Low
+CUST0020,Rudra,Gupta,03-07-2000,M,rudra.gupta88@examplebank.com,9931217574,"392, MG Road",Block C,Hyderabad,TS,503871,Verified,Low
+CUST0021,Ira,Gupta,22-03-1976,F,ira.gupta1@examplebank.com,9329312621,"197, MG Road",,Noida,UP,344337,Verified,Low
+CUST0022,Advika,Das,16-10-1998,F,advika.das6@examplebank.com,9717956702,"97, MG Road",Block B,Bengaluru,KA,450624,Verified,High
+CUST0023,Rudra,Mishra,06-04-1993,F,rudra.mishra18@examplebank.com,9198165857,"212, MG Road",,Bengaluru,KA,376865,Verified,Medium
+CUST0024,Sara,Das,14-08-1990,M,sara.das76@examplebank.com,9890565908,"324, MG Road",Block B,Noida,UP,820227,Verified,High
+CUST0025,Ira,Gupta,14-08-1974,M,ira.gupta42@examplebank.com,9905243527,"416, MG Road",Apt 1875,Hyderabad,TS,291853,Verified,Medium
+CUST0026,Saanvi,Basu,06-06-1976,F,saanvi.basu12@examplebank.com,9899475386,"339, MG Road",Apt 310,Ahmedabad,GJ,243946,Verified,Medium
+CUST0027,Advika,Chatterjee,08-05-2003,F,advika.chatterjee7@examplebank.com,9997399762,"549, MG Road",Apt 1875,Noida,UP,490559,Verified,High
+CUST0028,Rudra,Mehta,22-01-1957,F,rudra.mehta36@examplebank.com,9220373332,"927, MG Road",Apt 1875,Bengaluru,KA,757643,Verified,High
+CUST0029,Krishna,Shetty,28-03-1989,M,krishna.shetty41@examplebank.com,9162031941,"297, MG Road",Block B,Bengaluru,KA,927690,Verified,Low
+CUST0030,Saanvi,Mishra,05-12-1969,M,saanvi.mishra96@examplebank.com,9401239814,"645, MG Road",Apt 960,Mumbai,MH,380708,Verified,High
+CUST0031,Ira,Mehta,17-01-1966,F,ira.mehta43@examplebank.com,9838137263,"298, MG Road",Block A,Pune,MH,235063,Verified,Medium
+CUST0032,Saanvi,Basu,31-01-1982,F,saanvi.basu36@examplebank.com,9300587553,"980, MG Road",Block A,Pune,MH,300155,Verified,Medium
+CUST0033,Rohan,Gupta,14-11-1978,F,rohan.gupta4@examplebank.com,9603999773,"524, MG Road",Block C,Kolkata,WB,560727,Verified,Medium
+CUST0034,Vihaan,Verma,29-03-1957,M,vihaan.verma43@examplebank.com,9173809137,"819, MG Road",Block C,Chennai,TN,696428,Verified,Medium
+CUST0035,Sai,Basu,07-07-1973,F,sai.basu71@examplebank.com,9873091557,"738, MG Road",Apt 1875,Bengaluru,KA,542359,Pending,Low
+CUST0036,Advika,Basu,07-09-1991,M,advika.basu45@examplebank.com,9770617086,"658, MG Road",,Ahmedabad,GJ,759655,Verified,Low
+CUST0037,Aditya,Verma,06-02-1962,M,aditya.verma25@examplebank.com,9451731214,"974, MG Road",Block B,Mumbai,MH,350865,Verified,High
+CUST0038,Ira,Mehta,18-09-1962,M,ira.mehta18@examplebank.com,9106136482,"135, MG Road",Apt 310,Noida,UP,728829,Verified,Low
+CUST0039,Vihaan,Gupta,27-04-1967,M,vihaan.gupta42@examplebank.com,9305156742,"438, MG Road",Block C,Kolkata,WB,217495,Verified,Medium
+CUST0040,Krishna,Chatterjee,18-11-1994,M,krishna.chatterjee10@examplebank.com,9452892913,"963, MG Road",Block A,Delhi,DL,366268,Pending,High
+CUST0041,Ira,Singh,23-07-1983,F,ira.singh69@examplebank.com,9966074954,"29, MG Road",,Pune,MH,763745,Verified,High
+CUST0042,Aditya,Chatterjee,20-02-1976,M,aditya.chatterjee85@examplebank.com,9772442259,"147, MG Road",Block A,Ahmedabad,GJ,620848,Verified,Low
+CUST0043,Rohan,Menon,13-09-1985,F,rohan.menon21@examplebank.com,9210803187,"87, MG Road",Apt 960,Hyderabad,TS,866099,Verified,High
+CUST0044,Ira,Verma,03-01-1980,F,ira.verma47@examplebank.com,9513741270,"807, MG Road",Apt 960,Kolkata,WB,485988,Verified,High
+CUST0045,Aditya,Basu,11-11-1985,F,aditya.basu58@examplebank.com,9153751321,"41, MG Road",Apt 310,Pune,MH,897776,Verified,Medium
+CUST0046,Saanvi,Das,07-10-1985,M,saanvi.das1@examplebank.com,9839576794,"895, MG Road",Apt 310,Chennai,TN,615222,Verified,High
+CUST0047,Sara,Sharma,18-01-1957,F,sara.sharma64@examplebank.com,9221209326,"76, MG Road",Apt 960,Noida,UP,571234,Verified,Low
+CUST0048,Navya,Mishra,02-05-1977,M,navya.mishra33@examplebank.com,9977976593,"415, MG Road",Block B,Mumbai,MH,905390,Verified,High
+CUST0049,Sai,Singh,11-03-1988,F,sai.singh14@examplebank.com,9850368040,"693, MG Road",Apt 310,Pune,MH,748285,Verified,Medium
+CUST0050,Krishna,Iyer,23-09-1982,M,krishna.iyer98@examplebank.com,9276365767,"629, MG Road",Block B,Hyderabad,TS,182986,Verified,High
+CUST0051,Rohan,Iyer,10-10-1963,F,rohan.iyer65@examplebank.com,9929565215,"593, MG Road",Block A,Noida,UP,482907,Pending,Low
+CUST0052,Ira,Gupta,20-11-1998,F,ira.gupta74@examplebank.com,9866115719,"381, MG Road",,Mumbai,MH,935244,Verified,Medium
+CUST0053,Vihaan,Das,30-03-1980,F,vihaan.das12@examplebank.com,9179500583,"514, MG Road",Block C,Ahmedabad,GJ,151498,Pending,Medium
+CUST0054,Sai,Shetty,28-07-1976,F,sai.shetty64@examplebank.com,9772785085,"764, MG Road",,Chennai,TN,626431,Verified,Medium
+CUST0055,Sara,Sharma,27-09-1986,F,sara.sharma39@examplebank.com,9672965508,"790, MG Road",,Bengaluru,KA,223112,Verified,Low
+CUST0056,Sai,Basu,27-08-1995,M,sai.basu65@examplebank.com,9184037831,"870, MG Road",Block A,Gurugram,HR,573907,Verified,High
+CUST0057,Navya,Shetty,16-10-1984,F,navya.shetty29@examplebank.com,9538957917,"907, MG Road",Block C,Kolkata,WB,478066,Verified,Low
+CUST0058,Sai,Khan,12-01-1970,M,sai.khan24@examplebank.com,9609568941,"513, MG Road",,Bengaluru,KA,342156,Verified,High
+CUST0059,Advika,Sharma,08-12-1959,M,advika.sharma48@examplebank.com,9559143754,"635, MG Road",Block A,Kolkata,WB,848002,Verified,Low
+CUST0060,Saanvi,Chatterjee,14-04-1965,F,saanvi.chatterjee50@examplebank.com,9367113456,"196, MG Road",,Gurugram,HR,206522,Verified,Medium
+CUST0061,Rohan,Gupta,10-09-1983,M,rohan.gupta91@examplebank.com,9656169261,"52, MG Road",Block A,Delhi,DL,183066,Verified,Low
+CUST0062,Aditya,Iyer,25-05-1994,F,aditya.iyer30@examplebank.com,9328375279,"806, MG Road",Apt 1875,Gurugram,HR,535245,Verified,Medium
+CUST0063,Myra,Chatterjee,22-12-1992,M,myra.chatterjee6@examplebank.com,9592685039,"449, MG Road",Block A,Kolkata,WB,851289,Verified,Medium
+CUST0064,Aditya,Singh,28-02-1965,M,aditya.singh43@examplebank.com,9811697468,"273, MG Road",Apt 960,Pune,MH,210350,Verified,High
+CUST0065,Aditya,Khan,22-12-1979,M,aditya.khan90@examplebank.com,9950647685,"902, MG Road",,Pune,MH,137838,Verified,High
+CUST0066,Myra,Iyer,10-05-1999,M,myra.iyer74@examplebank.com,9446449417,"981, MG Road",Block B,Chennai,TN,385529,Verified,Low
+CUST0067,Advika,Mehta,19-03-1990,M,advika.mehta20@examplebank.com,9265375557,"944, MG Road",Apt 1875,Bengaluru,KA,274838,Verified,Low
+CUST0068,Aditya,Sharma,24-03-1985,F,aditya.sharma32@examplebank.com,9452401884,"665, MG Road",Apt 310,Mumbai,MH,457920,Pending,Medium
+CUST0069,Saanvi,Verma,24-06-1967,M,saanvi.verma29@examplebank.com,9171356153,"307, MG Road",Block B,Hyderabad,TS,569927,Verified,Medium
+CUST0070,Krishna,Chatterjee,05-02-1960,M,krishna.chatterjee26@examplebank.com,9296272328,"406, MG Road",Apt 310,Noida,UP,178757,Verified,Medium
+CUST0071,Navya,Iyer,09-06-1974,M,navya.iyer58@examplebank.com,9712963546,"626, MG Road",Apt 1875,Kolkata,WB,618419,Verified,Low
+CUST0072,Sara,Sharma,10-03-1958,M,sara.sharma85@examplebank.com,9374607706,"909, MG Road",Apt 1875,Bengaluru,KA,468973,Verified,Medium
+CUST0073,Sai,Das,21-11-1980,F,sai.das5@examplebank.com,9190063476,"863, MG Road",Apt 310,Ahmedabad,GJ,110998,Verified,Medium
+CUST0074,Krishna,Mishra,18-05-1960,F,krishna.mishra69@examplebank.com,9281257613,"893, MG Road",Block C,Chennai,TN,653363,Verified,Medium
+CUST0075,Advika,Khan,27-11-1984,M,advika.khan31@examplebank.com,9187330131,"304, MG Road",,Mumbai,MH,615137,Verified,Low
+CUST0076,Krishna,Nair,19-08-1969,M,krishna.nair87@examplebank.com,9252285727,"24, MG Road",Apt 310,Noida,UP,688930,Verified,Medium
+CUST0077,Rohan,Mehta,01-10-2003,F,rohan.mehta95@examplebank.com,9909299044,"199, MG Road",Block A,Bengaluru,KA,813154,Verified,Low
+CUST0078,Sara,Basu,16-09-1997,F,sara.basu74@examplebank.com,9439702270,"524, MG Road",Apt 1875,Hyderabad,TS,754124,Verified,Medium
+CUST0079,Aditya,Mishra,01-04-1986,F,aditya.mishra92@examplebank.com,9431554223,"11, MG Road",Block C,Bengaluru,KA,982594,Verified,Low
+CUST0080,Sai,Singh,26-01-1994,F,sai.singh58@examplebank.com,9108270878,"369, MG Road",Block C,Bengaluru,KA,388905,Verified,Medium
+CUST0081,Ira,Shetty,14-08-1994,M,ira.shetty33@examplebank.com,9764493119,"618, MG Road",Apt 310,Hyderabad,TS,617158,Verified,High
+CUST0082,Saanvi,Basu,30-01-1994,M,saanvi.basu77@examplebank.com,9734857933,"498, MG Road",Apt 960,Noida,UP,691861,Verified,Low
+CUST0083,Myra,Singh,24-01-1976,F,myra.singh53@examplebank.com,9419917132,"322, MG Road",Block B,Kolkata,WB,187908,Pending,High
+CUST0084,Sara,Singh,18-05-2003,F,sara.singh40@examplebank.com,9965979667,"972, MG Road",Block B,Noida,UP,174913,Verified,High
+CUST0085,Ishaan,Basu,05-08-1976,M,ishaan.basu83@examplebank.com,9605956732,"265, MG Road",Apt 960,Chennai,TN,574495,Verified,Medium
+CUST0086,Ishaan,Khan,27-11-1996,M,ishaan.khan80@examplebank.com,9601268592,"398, MG Road",Block B,Bengaluru,KA,773760,Pending,High
+CUST0087,Sara,Sharma,22-05-1986,M,sara.sharma19@examplebank.com,9116313148,"536, MG Road",,Hyderabad,TS,378204,Verified,High
+CUST0088,Saanvi,Sharma,29-06-1978,F,saanvi.sharma2@examplebank.com,9495067666,"507, MG Road",Apt 1875,Kolkata,WB,227986,Verified,Medium
+CUST0089,Sai,Mishra,08-05-1987,M,sai.mishra77@examplebank.com,9102129889,"487, MG Road",Apt 310,Bengaluru,KA,242252,Pending,Medium
+CUST0090,Saanvi,Nair,17-10-2003,M,saanvi.nair46@examplebank.com,9275663665,"964, MG Road",Apt 310,Mumbai,MH,901268,Verified,High
+CUST0091,Krishna,Nair,08-10-1958,M,krishna.nair37@examplebank.com,9248919380,"922, MG Road",Apt 310,Delhi,DL,346484,Verified,Medium
+CUST0092,Krishna,Basu,31-05-1972,M,krishna.basu77@examplebank.com,9474788207,"875, MG Road",,Noida,UP,877948,Verified,Low
+CUST0093,Rudra,Basu,01-08-2001,M,rudra.basu3@examplebank.com,9848257001,"370, MG Road",Block B,Hyderabad,TS,211444,Verified,Low
+CUST0094,Advika,Khan,13-10-1963,M,advika.khan7@examplebank.com,9453572848,"305, MG Road",,Kolkata,WB,612498,Verified,Medium
+CUST0095,Navya,Shetty,19-12-1961,F,navya.shetty31@examplebank.com,9158517299,"966, MG Road",Block B,Bengaluru,KA,317832,Verified,Low
+CUST0096,Sara,Khan,14-09-1985,M,sara.khan13@examplebank.com,9695659309,"603, MG Road",Apt 310,Mumbai,MH,483044,Verified,Medium
+CUST0097,Rudra,Menon,13-05-1983,M,rudra.menon31@examplebank.com,9439037152,"377, MG Road",Block A,Mumbai,MH,638314,Verified,Low
+CUST0098,Krishna,Das,25-12-1996,F,krishna.das15@examplebank.com,9798021748,"440, MG Road",Apt 1875,Ahmedabad,GJ,883504,Verified,High
+CUST0099,Vihaan,Iyer,30-10-1964,M,vihaan.iyer5@examplebank.com,9660780251,"719, MG Road",Apt 960,Hyderabad,TS,841929,Verified,High
+CUST0100,Ishaan,Nair,20-02-1998,M,ishaan.nair41@examplebank.com,9250595163,"688, MG Road",,Bengaluru,KA,627837,Pending,Medium
+CUST0101,Sai,Basu,29-03-1967,M,sai.basu82@examplebank.com,9235485392,"36, MG Road",Apt 960,Mumbai,MH,964424,Verified,Low
+CUST0102,Vihaan,Iyer,02-02-1959,F,vihaan.iyer36@examplebank.com,9925348961,"487, MG Road",Block A,Mumbai,MH,193330,Verified,High
+CUST0103,Ishaan,Gupta,07-08-1961,F,ishaan.gupta30@examplebank.com,9968255163,"739, MG Road",Apt 960,Bengaluru,KA,245779,Verified,Medium
+CUST0104,Ira,Mishra,29-09-1972,F,ira.mishra20@examplebank.com,9109644483,"414, MG Road",,Kolkata,WB,426311,Verified,High
+CUST0105,Vihaan,Verma,18-01-1985,F,vihaan.verma66@examplebank.com,9863895203,"872, MG Road",Block C,Chennai,TN,884136,Verified,Low
+CUST0106,Ishaan,Sharma,31-08-1974,F,ishaan.sharma38@examplebank.com,9531575307,"481, MG Road",,Hyderabad,TS,865143,Verified,Low
+CUST0107,Vihaan,Iyer,03-09-1964,M,vihaan.iyer84@examplebank.com,9878413251,"513, MG Road",Apt 960,Delhi,DL,217771,Verified,High
+CUST0108,Ira,Shetty,01-04-1969,F,ira.shetty32@examplebank.com,9476039028,"29, MG Road",Apt 960,Noida,UP,738311,Verified,Low
+CUST0109,Krishna,Chatterjee,12-01-1994,M,krishna.chatterjee69@examplebank.com,9689255636,"344, MG Road",Apt 1875,Gurugram,HR,606097,Verified,High
+CUST0110,Sara,Shetty,25-02-1960,F,sara.shetty77@examplebank.com,9934943260,"589, MG Road",Block B,Ahmedabad,GJ,779054,Verified,Low
+CUST0111,Ishaan,Basu,10-11-1971,M,ishaan.basu33@examplebank.com,9280765569,"668, MG Road",Block A,Ahmedabad,GJ,433847,Verified,Low
+CUST0112,Vihaan,Shetty,11-03-1975,M,vihaan.shetty12@examplebank.com,9486440077,"811, MG Road",Apt 310,Pune,MH,237053,Verified,Medium
+CUST0113,Aditya,Sharma,19-06-1987,F,aditya.sharma84@examplebank.com,9892189387,"368, MG Road",Apt 960,Delhi,DL,574025,Verified,Medium
+CUST0114,Ira,Sharma,17-02-1991,M,ira.sharma59@examplebank.com,9743516641,"493, MG Road",Block B,Mumbai,MH,342130,Verified,Low
+CUST0115,Sara,Gupta,03-01-1994,M,sara.gupta63@examplebank.com,9842984909,"628, MG Road",Apt 310,Chennai,TN,742724,Verified,Low
+CUST0116,Rudra,Sharma,18-09-1960,M,rudra.sharma30@examplebank.com,9676305877,"140, MG Road",Block A,Delhi,DL,932137,Verified,Low
+CUST0117,Myra,Sharma,16-08-1985,M,myra.sharma76@examplebank.com,9868883282,"374, MG Road",,Pune,MH,137158,Verified,High
+CUST0118,Sai,Nair,11-11-1999,M,sai.nair27@examplebank.com,9536416019,"470, MG Road",Apt 310,Mumbai,MH,148515,Verified,Medium
+CUST0119,Myra,Nair,22-10-1992,M,myra.nair78@examplebank.com,9132582612,"301, MG Road",Block B,Hyderabad,TS,865786,Verified,High
+CUST0120,Rudra,Iyer,14-09-1989,F,rudra.iyer33@examplebank.com,9178392248,"960, MG Road",Block A,Pune,MH,910677,Verified,Medium
+CUST0121,Myra,Mehta,06-03-1996,F,myra.mehta84@examplebank.com,9524875817,"544, MG Road",,Kolkata,WB,260603,Verified,High
